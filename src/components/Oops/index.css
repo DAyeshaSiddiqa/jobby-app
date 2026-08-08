@@ -1,0 +1,48 @@
+.oops-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding-top: 5%;
+  font-family: Roboto;
+}
+
+.oops-heading {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffffff;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.failure-img {
+  width: 45%;
+}
+
+.oops-content {
+  color: #7e858e;
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.retry-btn {
+  color: #ffffff;
+  background-color: #4f46e5;
+  border: none;
+  text-align: center;
+  font-size: 16px;
+  border-radius: 7px;
+  width: 75px;
+  height: 25px;
+}
+
+@media screen and (max-width: 576px) {
+  .oops-heading {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .oops-content {
+    font-size: 13px;
+  }
+}

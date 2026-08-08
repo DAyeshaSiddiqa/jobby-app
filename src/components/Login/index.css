@@ -1,0 +1,127 @@
+.login-main-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #121212;
+}
+
+.login-inner-container {
+  height: 46vh;
+  width: 39vw;
+  background-color: #272727;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: left;
+}
+
+.login-website-logo {
+  height: 50px;
+  width: 175px;
+  margin-bottom: 40px;
+}
+
+.login-input-container {
+  display: flex;
+  flex-direction: column;
+  font-family: Roboto;
+  margin-bottom: 12px;
+}
+
+.login-label {
+  font-size: 13px;
+  color: #ffffff;
+  margin-bottom: 8px;
+  margin-top: 10px;
+}
+
+.login-input-box {
+  height: 35px;
+  width: 100%;
+  background-color: transparent;
+  border: 1px solid #475569;
+  border-radius: 8px;
+  padding: 15px;
+  color: #ffffff;
+  outline: none;
+}
+
+.login-button {
+  background-color: #6366f1;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  outline: none;
+  text-align: center;
+  border-radius: 9px;
+  height: 45px;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.error-msg {
+  color: #ff0b37;
+  font-family: Roboto;
+  font-size: 15px;
+  margin-top: 3px;
+}
+
+.form-container {
+  width: 80%;
+}
+
+.credentials {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  background-color: #272727;
+  border: 1px solid #ff0b37;
+  box-shadow: 1px 1px 1px 1px #ffffff;
+  border-radius: 9px;
+  font-family: Roboto;
+  color: #ffffff;
+  margin-right: 25px;
+  margin-top: 25px;
+  align-self: flex-end;
+  padding: 15px;
+}
+
+.cred-content {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+@media screen and (max-width: 576px) {
+  .login-inner-container {
+    width: 90vw;
+  }
+  .login-website-logo {
+    height: 25px;
+    width: 75px;
+  }
+}
+
+@media screen and (max-width: 575px) {
+  .login-inner-container {
+    height: 63vh;
+  }
+  .login-website-logo {
+    height: 15px;
+    width: 60px;
+    margin-bottom: 20px;
+  }
+  .login-button {
+    height: 35px;
+  }
+  .error-msg {
+    font-size: 7px;
+  }
+}

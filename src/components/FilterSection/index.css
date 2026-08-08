@@ -1,0 +1,51 @@
+.filter-line {
+  margin-top: 18px;
+  margin-bottom: 18px;
+  width: 90%;
+  font-family: Roboto;
+  border: 1px solid #7e858e;
+}
+
+.filter-heading {
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.items-container {
+  list-style-type: none;
+  font-family: Roboto;
+}
+
+.items {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.filter-label {
+  cursor: pointer;
+  font-size: 13px;
+  margin-left: 15px;
+  color: #f8fafc;
+}
+
+.input-box {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+}
+
+.st{
+  color: #ffffff;
+}
+
+@media screen and (max-width: 576px) {
+  .filter-heading {
+    font-size: 13px;
+    margin-bottom: 13px;
+  }
+  .filter-line {
+    width: 100%;
+  }
+}

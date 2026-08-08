@@ -1,0 +1,121 @@
+.job-item-container {
+  width: 98%;
+  background-color: #272727;
+  color: #ffffff;
+  font-family: Roboto;
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+}
+
+.job-item-top-section {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.company-logo {
+  height: 45px;
+  width: 45px;
+  margin-right: 12px;
+  margin-top: 2px;
+}
+
+.job-role {
+  font-size: 18px;
+  margin-bottom: 11px;
+}
+
+.job-rating {
+  font-size: 18px;
+}
+
+.star-icon {
+  height: 15px;
+  width: 15px;
+  color: #fbbf24;
+  margin-right: 5px;
+}
+
+.job-item-middle-section {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.job-item-info {
+  margin-right: 15px;
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+}
+
+.job-item-icon {
+  color: #ffffff;
+  height: 18px;
+  width: 18px;
+  margin-right: 7px;
+}
+
+.job-package {
+  margin-left: auto;
+  font-size: 17px;
+}
+
+.job-item-line {
+  border: 1px solid #475569;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.job-desc-head {
+  font-size: 16px;
+  margin-bottom: 15px;
+  font-weight: normal;
+}
+
+.job-description {
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.info {
+  font-size: 13px;
+}
+
+@media screen and (max-width: 576px) {
+  .job-item-container {
+    margin-bottom: 14px;
+  }
+  .job-item-top-section {
+    margin-bottom: 14px;
+  }
+  .company-logo {
+    height: 35px;
+    width: 35px;
+  }
+  .job-role {
+    font-size: 14px;
+  }
+  .job-rating {
+    font-size: 14px;
+  }
+  .job-item-icon {
+    height: 12px;
+    width: 12px;
+  }
+  .job-package {
+    font-size: 14px;
+  }
+  .job-desc-head {
+    font-size: 12px;
+  }
+  .job-description {
+    font-size: 11px;
+  }
+  .info {
+    font-size: 11px;
+  }
+}
